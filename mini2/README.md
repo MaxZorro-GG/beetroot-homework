@@ -1,4 +1,4 @@
-# mini2 — Світлофор за ПДР України (ESP32-S3, ESP-IDF)
+# Міні-проєкт2. Світлофор
 
 Beetroot Academy, Embedded Development — **Модуль 2, мініпроєкт (заняття 28)**.
 
